@@ -1,0 +1,20 @@
+# virtual env
+streamlit_env/
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# mac
+.DS_Store
+
+# model/artifacts (keep if you want, remove these 2 lines if you DO want to push artifacts)
+# artifacts/
+
+# datasets (recommended)
+*.csv
+
+# notebooks
+.ipynb_checkpoints/
